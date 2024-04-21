@@ -1,0 +1,1 @@
+While I don't have access to information after November 2023, I can guide you through the general process of packaging a custom .NET example template based on my knowledge up to that point. The specific steps might have evolved, so it's recommended to check the latest documentation and tools.
